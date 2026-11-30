@@ -397,9 +397,11 @@ class ExpansionProfile(Profile):
 
 class LazarusProfile(ExpansionProfile):
     name, short = "Pokémon Lazarus (v2.0)", "Lazarus"
-    # Fennekin is female in-game with personality byte 58, so Lazarus raised its ratio
-    # (official 31); 50/50 assumed, and for its evolutions too.
-    known_genders = {653: 127, 654: 127, 655: 127}
+    # Confirmed in-game (official ratio 31 = 87.5% male): a female Fennekin with personality
+    # byte 58 and a female Totodile with byte 99 (and a male one with 167) fit 50/50.
+    # Evolutions assumed to match.
+    known_genders = {653: 127, 654: 127, 655: 127,      # Fennekin, Braixen, Delphox
+                     158: 127, 159: 127, 160: 127}      # Totodile, Croconaw, Feraligatr
     check_genders = True
 
 
