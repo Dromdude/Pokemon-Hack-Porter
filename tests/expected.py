@@ -45,6 +45,22 @@ EXPECTED = {
         "Box1, slot 1":  ("Vulpix", 1, "F", "Sassy", ["Ember"], 1, 1),
         "Box1, slot 2":  ("Eevee", 1, "M", "Lonely", ["Helping Hand", "Growl", "Tackle", "Tail Whip"], 1, 1),
     },
+    "lazarus_2.sav": {  # Pokemon Lazarus v2.0, later in the same playthrough (video of every summary page, 2026-11-30)
+        "Party 1":       ("Totodile", 17, "F", "Serious", ["Water Gun", "Rage", "Bite", "Scary Face"], 15, 3195),
+        "Party 2":       ("Shroomish", 20, "M", "Sassy", ["Mega Drain", "Headbutt", "Poison Powder", "Leech Seed"], 3, 5513),
+        "Party 3":       ("Flaaffy", 19, "F", "Modest", ["Tackle", "Charge", "Thunder Wave", "Thunder Shock"], 4, None),
+        "Party 4":       ("Murkrow", 20, "F", "Adamant", ["Wing Attack", "Astonish", "Thief", "Haze"], 6, None),
+        "Party 5":       ("Trapinch", 18, "M", "Mild", ["Bulldoze", "Bite", "Sand Tomb", "Rock Slide"], 1, None),
+        "Party 6":       ("Braixen", 21, "F", "Quiet", ["Psybeam", "Flame Charge", "Fire Spin", "Magical Leaf"], 5, 6581),
+        "Box1, slot 1":  ("Vulpix", 1, "F", "Sassy", ["Ember"], 1, None),
+        "Box1, slot 2":  ("Eevee", 1, "M", "Lonely", ["Helping Hand", "Growl", "Tackle", "Tail Whip"], 1, None),
+        "Box1, slot 3":  ("Rockruff", 12, "F", "Quirky", ["Leer", "Sand Attack", "Bite", "Howl"], 12, None),
+        "Box1, slot 4":  ("Ducklett", 17, "F", "Careful", ["Water Gun", "Water Pulse", "Defog", "Aerial Ace"], 3, None),
+        "Box14, slot 1": ("Ponyta (Galarian)", 12, "F", "Bashful", ["Tackle", "Growl", "Tail Whip", "Confusion"], 12, 1728),
+        "Box14, slot 2": ("Applin", 15, "F", "Bold", ["Withdraw", "Astonish"], 15, None),
+        "Box14, slot 4": ("Buizel", 15, "M", "Modest", ["Growl", "Water Sport", "Quick Attack", "Water Gun"], 15, None),
+        "Box14, slot 5": ("Totodile", 15, "M", "Careful", ["Water Gun", "Rage", "Bite", "Scary Face"], 15, None),
+    },
 }
 
 # Things the hacks show that official files can't hold (expected, not bugs).
@@ -54,6 +70,7 @@ HACK_ONLY = {
     "unbound.sav": "Beldum also knows Metal Bash (Unbound-only move, ID 499) and levels up faster.",
     "gaia.sav": "Bidoof shows Run Away (its Hidden Ability slot in Gaia).",
     "lazarus.sav": "Fennekin is female: Lazarus changed Fennekin's gender odds. Vulpix/Eevee are in Cherish Balls.",
+    "lazarus_2.sav": "Party Totodile is female: Lazarus changed Totodile's gender odds too (built in since 1.2).",
 }
 
 # Without the hack's ROM these can't match (the save alone doesn't say). With the ROM loaded they must.
